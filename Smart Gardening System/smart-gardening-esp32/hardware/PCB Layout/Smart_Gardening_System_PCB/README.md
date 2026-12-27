@@ -1,7 +1,7 @@
 # Smart Gardening System PCB (Single-sided, 176 × 140 mm)
 
 ## Printing and Toner Transfer
-- `1_in_ui_mach_1-1.pdf`: print at **100% / Actual size**, do NOT select "Fit to page", do NOT mirror.
+- `pcb_toner_transfer.pdf`: print at **100% / Actual size**, do NOT select "Fit to page", do NOT mirror.
   On paper, the text "NHOM08 EE3003" will appear mirrored; after transferring to copper, it should read left-to-right.
 - Measure the border after printing: it must be exactly 176 × 140 mm.
 - **Test-print on plain paper first**, then place the ESP32, relays, LM2596 modules, screw terminals, fuse holder, OLED, buttons, and buzzer on it to verify pin alignment.
@@ -26,7 +26,7 @@
 | BZ1 | 12 mm active 5 V buzzer, 7.6 mm pin spacing | 1 |
 | J6, J7, J8 | Male pin headers (3-pin, 3-pin, 5-pin) | 1 set |
 
-## Soldering (per `2_so_do_lap_rap.pdf`)
+## Soldering (per `pcb_assembly_diagram.pdf`)
 1. Solder the **13 jumper wires JP1–JP13** (bold lines on the diagram) first on the component side, using insulated wire.
 2. Solder resistors, diodes (cathode band facing `K`), then transistors (`E B C` matching the silkscreen), then bulky components.
 3. Reinforce the +12V rail and the 4 load output traces with extra solder.
