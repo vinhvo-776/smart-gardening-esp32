@@ -1,3 +1,5 @@
+> Reference only: This PCB layout was not fully designed by me and has not been fabricated or verified in hardware. The working prototype was built on a protoboard with rear point-to-point wiring. :))
+
 # Smart Gardening System PCB (Single-sided, 176 × 140 mm)
 
 ## Printing and Toner Transfer
