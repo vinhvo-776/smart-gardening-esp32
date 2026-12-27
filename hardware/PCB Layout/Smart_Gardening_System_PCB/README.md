@@ -1,4 +1,5 @@
-> Reference only: This PCB layout was not fully designed by me and has not been fabricated or verified in hardware. The working prototype was built on a protoboard with rear point-to-point wiring. :))
+> [!WARNING]
+> **Note on PCB Layout:** The single-sided PCB layout included in this repository was not entirely designed by me and has **not yet been physically fabricated or tested**. My actual working prototype was built on a **protoboard (perfboard)** with point-to-point wiring soldered on the back. Feel free to test the PCB layout and share feedback on whether it works stably!
 
 # Smart Gardening System PCB (Single-sided, 176 × 140 mm)
 
